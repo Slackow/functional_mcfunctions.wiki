@@ -30,16 +30,16 @@ You can use `replace` to replace a certain character or string of characters wit
 
 `'foo, bar, baz, bar'.replace('bar', 'foo')` returns `'foo, foo, baz, foo'`
 
-### length
+### Length
 it's technically not a function, but using `foo.length` will return the length of the string in question. It is the exact same thing for strings.
 
-## String Interpolation and addition
+## String Interpolation and Addition
 
 if you add two strings, it will function like in java and automatically combine them
 if `foo == 3`
 `'foo: ' + foo` returns `'foo: 3'`
 
-However, the prefered method is using string interpolation, since it uses a StringBuilder behind the scenes, and looks much nicer.
+However, the preferred method is using string interpolation, since it uses a StringBuilder behind the scenes, and looks much nicer.
 
 `'foo: $foo'` returns `'foo: 3'`
 
