@@ -60,12 +60,55 @@ You can also interpolate an expression
 
 # Lists
 
-Lists have many methods, some based on streams, and some based on lists in java,
-mainly because the implementation is easy, it basically just exposes the method.
 
 ## List literals
-### lists can be defined similar to JS
+### lists can be defined similarly to JS
 
 `var list = [0, 2, 3, 4, 1];`
 
+## List functions
 
+Lists have many methods/functions, some based on streams, and some based on lists in Java,
+mainly because the implementation is easy, it basically just exposes the method.
+
+### length
+
+length gives you the length of the list. `['', 'a'].length()` returns `2`
+
+### map
+
+### filter
+
+### sorted
+
+### add
+
+### insert
+
+### removeAt
+
+### indexOf
+
+### lastIndexOf
+
+### clone
+
+### addAll
+
+### insertAll
+
+### removeAll
+
+### removeIf
+
+### replaceAll
+
+### anyMatch
+
+### allMatch
+
+### noneMatch
+
+### clear
+
+### contains
