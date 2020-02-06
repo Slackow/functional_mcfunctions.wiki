@@ -1,5 +1,7 @@
 Welcome to the **functional_mcfunctions** wiki!
-This is the equivalent of a JavaDoc for this language, to explain the nuances and things you may have expected to be implemented differently. You may not expect half the features that were added to be in here because they really are not all that necessary, but they were implemented.
+This is the equivalent of a JavaDoc for this language, to explain the nuances and things
+you may have expected to be implemented differently. You may not expect half the features
+that were added to be in here because they really are not all that necessary, but they were implemented.
 # Strings
 Strings are Immutable, just like most languages.
 ## String Literals
@@ -20,7 +22,8 @@ note that for ' and ", you may not need to escape them depending on which one yo
 ## String Functions
 ### Substrings and reversing
 There are few string functions implemented right now and some of them are implemented with syntax.
-you can get a substring with `foo[0:2]`.
+
+You can get a substring with `foo[0:2]`.
 The same syntax is used on lists, to get sublists, you can also use this to reverse the string if you use an increment.
 `'string'[::-1]` returns `'gnirts'`
 
@@ -29,6 +32,11 @@ You can also say something like `string[0]` to get a single character of a strin
 You can use `replace` to replace a certain character or string of characters within a string with another one. Note that this does NOT use regex.
 
 `'foo, bar, baz, bar'.replace('bar', 'foo')` returns `'foo, foo, baz, foo'`
+
+### toNum
+
+Attempts to convert a string to a number, if the string is not in numerical form, it will throw an exception behind the scenes. 
+`'1.1'.toNum() + 2.9;` returns `4.0`
 
 ### Length
 it's technically not a function, but using `foo.length` will return the length of the string in question. It is the exact same thing for strings.
