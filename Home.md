@@ -44,13 +44,28 @@ it's technically not a function, but using `foo.length` will return the length o
 ## String Interpolation and Addition
 
 if you add two strings, it will function like in java and automatically combine them
+
 if `foo == 3`
+
 `'foo: ' + foo` returns `'foo: 3'`
 
-However, the preferred method is using string interpolation, since it uses a StringBuilder behind the scenes, and looks much nicer.
+However, the preferred method is using string interpolation, 
+since it uses a StringBuilder behind the scenes, and looks much nicer.
 
 `'foo: $foo'` returns `'foo: 3'`
 
 You can also interpolate an expression
 
 `'foo: ${foo + 1}'` returns `'foo: 4'`
+
+# Lists
+
+Lists have many methods, some based on streams, and some based on lists in java,
+mainly because the implementation is easy, it basically just exposes the method.
+
+## List literals
+### lists can be defined similar to JS
+
+`var list = [0, 2, 3, 4, 1];`
+
+
