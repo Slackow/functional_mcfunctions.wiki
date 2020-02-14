@@ -362,6 +362,39 @@ it also lazily evaluates, so if the first condition is found true, it will not b
 
 `!true` will return `false`
 
-# Commands and functions
-By now you must be wondering "why?" "what is the point?"
-This all just seems like a bad version of js, why make it.
+# Universal Operators
+
+
+# Commands and mcfunctions
+By now you must be wondering "why?" "What is the point?"
+This all just seems like a bad version of js, why make it?
+The answer is mcfunctions.
+
+This language has a special syntax that allows it to be efficient at making functions. If you want to write a command in a file, simply start the line with a `/`
+
+`/scoreboard players set length global $length`
+
+this is far from the only thing you can do, otherwise it wouldn't be more useful than any other templating language.
+
+you can use syntax like the following:
+
+Function Location: 'main:tick'
+```
+/execute as @e[tag=tick] at @s run $function {
+    # Ticking stuff
+    /say being ticked
+    /kill @s
+    log 'function generated';
+}
+```
+will generate 2 files.
+
+'main:tick'
+```
+execute as @e[tag=tick] at @s run function main:tick_1
+```
+'main:tick_1'
+```
+say being ticked
+kill @s
+```
