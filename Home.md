@@ -377,6 +377,30 @@ By now you must be wondering "why?" "What is the point?"
 This all just seems like a bad version of js, why make it?
 The answer is mcfunctions.
 
+For those unaware "mcfunction" is a programming language that has essentially zero control flow.
+mcfunction files consist simply of lists of instructions. There isn't even a "goto" instruction.
+the only way to implement a series of instructions to run conditionally is by separating those instructions into another file.
+basically if you want to say something like:
+```java
+if (player.isJumping()) {
+    player.sendMessage("I'm jumping!");
+    player.getStats().incrementJump();
+}
+```
+you would have to *separate the if block to another file*
+(kind of) like so:
+```java
+if (player.isJumping) run jump_function
+```
+(jump_function)
+```java
+player.sendMessage("I'm jumping!");
+player.getStats().incrementJump();
+```
+so then the primary purpose of this language is to provide a syntax that lets you do control flow like
+a regular language, and then transforms it into the actual understood format, example below:
+
+
 This language has a special syntax that allows it to be efficient at making functions. If you want to write a command in a file, simply start the line with a `/`
 
 `/scoreboard players set length global $length`
