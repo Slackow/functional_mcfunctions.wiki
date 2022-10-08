@@ -3,14 +3,18 @@ This is the equivalent of a JavaDoc for this language, to explain the nuances an
 you may have expected to be implemented differently. You may not expect half the features
 that were added to be in here because they really are not all that necessary, but they were implemented.
 
+For information on this purpose of this language, click [here](#Commands-and-mcfunctions)
+
 reserved keywords: These are keywords that cannot be used as variable names, or anywhere except for their intended use in syntax. These include:
 
 `assert, break, case, class, constructor, continue, default, do, else, false, for, gen, if, in, instance, is, log, function, null, new, return, switch, this, throw, true, var, while`
 
-not all of these keywords may be in use, but they may be reserved for possible future implementation. Most are.
+not all of these keywords may be in use, but they may be reserved for possible future implementation.
 
 If you want a good example of this language in use, You should look at the following repository:
-https://github.com/cowslayer7890/missle-wars
+https://github.com/Slackow/missle-wars
+
+
 
 # Strings
 Strings are Immutable, just like most languages.
@@ -352,7 +356,7 @@ it also lazily evaluates, so if the first condition is found true, it will not b
 
 `1 + 1 == 2 || null != null` will return `true` (without checking the second)
 
-`1 + 2 != 3 || 3 == 3` will return `true (checking both)
+`1 + 2 != 3 || 3 == 3` will return `true` (checking both)
 
 `1 + 2 != 3 || 3 != 3` will return `false`
 
