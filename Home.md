@@ -369,8 +369,6 @@ it also lazily evaluates, so if the first condition is found true, it will not b
 
 `!true` will return `false`
 
-# Universal Operators
-
 
 # Commands and mcfunctions
 By now you must be wondering "why?" "What is the point?"
@@ -407,6 +405,7 @@ This language has a special syntax that allows it to be efficient at making func
 
 this is far from the only thing you can do, otherwise it wouldn't be more useful than any other templating language.
 
+### Example
 you can use syntax like the following:
 
 Function Location: 'main:tick'
